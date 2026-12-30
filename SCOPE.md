@@ -1,0 +1,11 @@
+# Task 05 scope — UNSIGNED TEMPLATE
+- Owner/tester: [fill]
+- Authorized time window and timezone: [fill]
+- Target: my authorized local training application only (select ONE: Juice Shop http://127.0.0.1:3000 or official notice board http://127.0.0.1:4871).
+- Baseline version/commit/image ID: [fill]
+- Task 02 isolation evidence / Task 03 inventory / Task 04 confirmed findings reference: [fill]
+- Allowed: local defensive source/config changes in disposable copies, same safe proof checks with fictional data, ordinary functional smoke tests, evidence collection and regression testing.
+- Excluded: public targets, third-party systems, real data, destructive actions, unsafe payloads, credential collection, public deployment, or any test outside approved scope.
+- Stop if isolation or target identity fails, scope expires, unintended data appears, service becomes unstable, or authorization is uncertain. Record the reason; restore the baseline privately if needed.
+- Signature: [fill]
+- Date/time: [fill]

@@ -1,0 +1,12 @@
+.private/
+practice-target/
+node_modules/
+__pycache__/
+*.har
+*.pcap*
+*.log
+.env
+.env.*
+*.pem
+*.key
+raw/

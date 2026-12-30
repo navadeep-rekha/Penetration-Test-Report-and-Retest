@@ -1,0 +1,18 @@
+[
+  {
+    "id": "",
+    "title": "",
+    "card": "",
+    "owasp": "",
+    "route": "",
+    "likelihood": null,
+    "likelihood_reason": "",
+    "impact": null,
+    "impact_reason": "",
+    "business_impact": "",
+    "root_cause": "",
+    "remediation": "",
+    "evidence": "",
+    "proof_test": ""
+  }
+]

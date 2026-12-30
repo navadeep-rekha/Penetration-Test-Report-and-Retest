@@ -1,0 +1,22 @@
+[
+  {
+    "id": "",
+    "status": "Unresolved",
+    "change": "",
+    "commit": "",
+    "before_version": "",
+    "after_version": "",
+    "proof_test": "",
+    "before_result": "Not run",
+    "after_result": "Not run",
+    "before_evidence": "",
+    "after_evidence": "",
+    "smoke_result": "Not run",
+    "smoke_evidence": "",
+    "siblings": "Not checked",
+    "residual_risk": "",
+    "next_action": "",
+    "owner": "",
+    "time": ""
+  }
+]

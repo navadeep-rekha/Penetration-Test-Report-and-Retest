@@ -1,0 +1,7 @@
+# Evidence data contract
+Copy the two JSON templates under evidence/ to filenames findings.json and retests.json. Add actual rows only. For imports, update each evidence path to a sanitized file under evidence/. The checker requires unique F-number IDs and matching retest IDs.
+- findings: id, title, card, owasp, route, likelihood/impact (1–5 integers), reason for each, business_impact, root_cause, remediation, evidence, proof_test.
+- retests: id, status (Fixed/Reduced/Unresolved), change, commit, before_version, after_version, same proof_test, before_result (Fail), after_result (Pass/Fail/Not run), before_evidence/after_evidence, smoke_result (Pass/Fail/Not run), smoke_evidence, siblings (Checked/Not checked), residual_risk, next_action, owner, time. Fixed or Reduced requires actual change/commit. Reduced requires actual before/after and passing smoke evidence; unresolved may use Not run when honestly justified.
+- Collect approved, redacted proof outputs under evidence/before/ and evidence/after/. Keep full tokens, real names and signatures private.
+- Actual test ID must identify the same secure expectation in both versions. A transport failure is not a proof failure.
+- The checker validates required fields and evidence file existence, not authenticity or whether a commit exists in a remote repository. Manually verify the commit and its diff, target identity, before/after test outputs, workbook, PDF and remaining risk.

@@ -1,0 +1,5 @@
+# Package QA
+**Package checks passed; actual assessment and retest pending.**
+12 automated tests passed: risk boundary validation, invalid risk factors, missing files, appendix generation with fictional QA fixtures, false Fixed claim rejected, failed smoke checks, mismatched proof test, duplicate evidence path, honest Unresolved state, blank import refusal, import evidence reset, external evidence path rejection. The template starter intentionally returns NOT READY.
+Shell syntax and ZIP integrity checked. Official report workbook and DOCX are byte-for-byte originals; remove supplied examples and fill actual records before export. No workbook formulas were changed. 
+The reused Task 04 header collector is for the managed baseline; actual patched-image retest is not automated by it. Docker/Kali/VirtualBox and actual baseline/patch source are not available here. No actual fixes, before/after results, signatures, screenshots, commit hashes or report PDF claimed. QA fixtures are not student findings. The checker is structural only; it cannot verify truth or remote commits or guarantee acceptance.
